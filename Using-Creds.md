@@ -1,3 +1,7 @@
+### Attack example
+
+[![asciicast](https://asciinema.org/a/0b1hy63ivbt4rel70rwl3o2nb.png)](https://asciinema.org/a/0b1hy63ivbt4rel70rwl3o2nb?autoplay=1)
+
 ### Pick module
 
 Modules located under creds/ directory allow running dictionary attacks against various network services.
