@@ -1,5 +1,15 @@
 # The RouterSploit Framework
+
+## Usage
+* [Using exploits](https://github.com/reverse-shell/routersploit/wiki/Using-Exploits)
+* [Using creds modules](https://github.com/reverse-shell/routersploit/wiki/Using-Creds)
+* [Using scanners](https://github.com/reverse-shell/routersploit/wiki/Using-Scanners)
+
 ## Contribution
+
+### Ideas
+* [Ideas](https://github.com/reverse-shell/routersploit/wiki/Ideas)
+
 ### Testing
 * [Test modules](https://github.com/reverse-shell/routersploit/wiki/Testing-Modules)
 
