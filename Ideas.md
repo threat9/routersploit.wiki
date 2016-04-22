@@ -1,1 +1,1 @@
-Our goal is to make testing embedded devices easier and more effective. If you have any ideas let us know - feel free to create new issue.
+Our goal is to make testing security of embedded devices easier and more effective. If you have any ideas let us know - feel free to create new issue.
