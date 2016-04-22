@@ -1,9 +1,9 @@
 # The RouterSploit Framework
 
 ## Usage
-* [Using exploits](https://github.com/reverse-shell/routersploit/wiki/Using-Exploits)
-* [Using creds modules (bruteforce)](https://github.com/reverse-shell/routersploit/wiki/Using-Creds)
-* [Using scanners](https://github.com/reverse-shell/routersploit/wiki/Using-Scanners)
+* [Exploits](https://github.com/reverse-shell/routersploit/wiki/Using-Exploits)
+* [Creds modules (bruteforce)](https://github.com/reverse-shell/routersploit/wiki/Using-Creds)
+* [Scanners](https://github.com/reverse-shell/routersploit/wiki/Using-Scanners)
 
 ## Contribution
 
