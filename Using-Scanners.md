@@ -1,4 +1,8 @@
+### Attack example
+
 Scanners allow quickly verify if the target is vulnerable to any exploits.
+
+[![asciicast](https://asciinema.org/a/f53d35ylw7g6x65o6fx6ranu6.png)](https://asciinema.org/a/f53d35ylw7g6x65o6fx6ranu6?autoplay=1)
 
 ### Pick module
 
