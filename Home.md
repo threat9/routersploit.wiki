@@ -27,8 +27,13 @@ Update RouterSploit Framework often. Project is under heavy development and new 
     git pull
 
 # Usage
+The RouterSploit Framework consists of various modules that aids penetration testing operations:
 
-* [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
+* exploits - modules that take advantage of identified vulnerabilities
+* creds - modules designed to test credentials against network services
+* scanners - modules that check if target is vulnerable to any exploit
+
+Detailed usage: [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
 
 # Contribution
 * [Contribution Guidelines](https://github.com/reverse-shell/routersploit/wiki/Contribution-Guidelines)
