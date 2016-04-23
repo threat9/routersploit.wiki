@@ -27,8 +27,7 @@ The RouterSploit Framework consists of various modules that aids penetration tes
 * creds - modules designed to test credentials against network services
 * scanners - modules that check if target is vulnerable to any exploit
 
-Detailed usage: 
-* [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
+Check dedicated page [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
 
 # Contribution
 
@@ -39,8 +38,7 @@ There are many ways to contribute to The RouterSploit Framework project, and the
 * Contribute bug fixes, example code, documentation, or tutorials to routersploit.
 * Contribute new features to routersploit.
 
-Detailed:
-* [Contribution Guidelines](https://github.com/reverse-shell/routersploit/wiki/Contribution-Guidelines)
+Check our [Contribution Guidelines](https://github.com/reverse-shell/routersploit/wiki/Contribution-Guidelines)
 
 # License
 
