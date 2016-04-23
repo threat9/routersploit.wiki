@@ -32,7 +32,7 @@ Detailed usage:
 
 # Contribution
 
-There are many ways to contribute to RouterSploit project, and the routersploit team is grateful for all contributions. This overview summarizes the most important steps to get you started as a contributor.
+There are many ways to contribute to The RouterSploit Framework project, and the RouterSploit team is grateful for all contributions. This overview summarizes the most important steps to get you started as a contributor.
 
 * Report bugs to the routersploit issue tracker.
 * Make suggestions for changes, updates, or new features to the routersploit issue tracker.
