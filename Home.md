@@ -6,12 +6,6 @@ The RouterSploit Framework is an open-source exploitation framework dedicated to
 
 [![asciicast](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e.png)](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e?autoplay=1)
 
-It consists of various modules that aids penetration testing operations:
-
-- exploits - modules that take advantage of identified vulnerabilities
-- creds - modules designed to test credentials against network services
-- scanners - modules that check if target is vulnerable to any exploit
-
 # Installation
 
 	sudo apt-get install python-requests python-paramiko python-netsnmp
