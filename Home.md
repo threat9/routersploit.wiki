@@ -14,8 +14,13 @@ There are many ways to contribute to RouterSploit project, and the routersploit 
 * Contribute bug fixes, example code, documentation, or tutorials to routersploit.
 * Contribute new features to routersploit.
 
-### Ideas
-* [Ideas](https://github.com/reverse-shell/routersploit/wiki/Ideas)
+### Bug reports
+
+When submitting bug reports, please consider providing the following information:
+
+* Reproduction steps: step by step description to reproduce the problem.
+* Expected: Describe the behavior you expect.
+* Actual: Describe the behavior you see.
 
 ### Testing
 * [Test modules](https://github.com/reverse-shell/routersploit/wiki/Testing-Modules)
