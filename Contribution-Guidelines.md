@@ -19,7 +19,9 @@ When submitting bug reports, please consider providing the following information
 It is hard to test modules in all possible scenarios. If you would like to help:
 
 1) Check what device you have - identify vendor and version.
+
 2) Check if routersploit contains exploits for the device you posses.
+
 3) If exploit does not work but it should, check "show info" for more information. References should provide you with links to proof of concept exploits.
 
 Example:
