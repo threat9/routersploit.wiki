@@ -1,31 +1,39 @@
-# The RouterSploit Framework
+# RouterSploit - Router Exploitation Framework
 
-## Usage
-* [Exploits](https://github.com/reverse-shell/routersploit/wiki/Using-Exploits)
-* [Creds modules (bruteforce)](https://github.com/reverse-shell/routersploit/wiki/Using-Creds)
-* [Scanners](https://github.com/reverse-shell/routersploit/wiki/Using-Scanners)
+[![Build Status](https://travis-ci.org/reverse-shell/routersploit.svg?branch=master)](https://travis-ci.org/reverse-shell/routersploit)
 
-## Contribution
+The RouterSploit Framework is an open-source exploitation framework dedicated to embedded devices.
 
-There are many ways to contribute to RouterSploit project, and the routersploit team is grateful for all contributions. This overview summarizes the most important steps to get you started as a contributor.
+[![asciicast](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e.png)](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e?autoplay=1)
 
-* Report bugs to the routersploit issue tracker.
-* Make suggestions for changes, updates, or new features to the routersploit issue tracker.
-* Contribute bug fixes, example code, documentation, or tutorials to routersploit.
-* Contribute new features to routersploit.
+It consists of various modules that aids penetration testing operations:
 
-### Bug reports
+- exploits - modules that take advantage of identified vulnerabilities
+- creds - modules designed to test credentials against network services
+- scanners - modules that check if target is vulnerable to any exploit
 
-When submitting bug reports, please consider providing the following information:
+# Installation
 
-* Reproduction steps: step by step description to reproduce the problem.
-* Expected: Describe the behavior you expect.
-* Actual: Describe the behavior you see.
+	sudo apt-get install python-requests python-paramiko python-netsnmp
+	git clone https://github.com/reverse-shell/routersploit
+  cd routersploit
+	./rsf.py
 
-### Testing
-* [Test modules](https://github.com/reverse-shell/routersploit/wiki/Testing-Modules)
+# Update
 
-### Development
-* [Creating exploit module](https://github.com/reverse-shell/routersploit/wiki/Creating-Exploit)
-* [Creating creds module](https://github.com/reverse-shell/routersploit/wiki/Creating-Creds)
-* [Creating scanner module](https://github.com/reverse-shell/routersploit/wiki/Creating-Scanner)
+Update RouterSploit Framework often. Project is under heavy development and new modules are shipped almost everyday.
+
+    cd routersploit
+    git pull
+
+# Usage
+
+* [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
+
+# Contribution
+* [Contribution Guidelines](https://github.com/reverse-shell/routersploit/wiki/Contribution-Guidelines)
+
+# License
+
+License has been taken from BSD licensing and applied to RouterSploit Framework.
+Please see LICENSE for more details.
