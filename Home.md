@@ -10,7 +10,7 @@ The RouterSploit Framework is an open-source exploitation framework dedicated to
 
 	sudo apt-get install python-requests python-paramiko python-netsnmp
 	git clone https://github.com/reverse-shell/routersploit
-  cd routersploit
+	cd routersploit
 	./rsf.py
 
 # Update
