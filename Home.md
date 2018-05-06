@@ -1,46 +1,96 @@
-# RouterSploit - Router Exploitation Framework
+# RouterSploit - Exploitation Framework for Embedded Devices
 
-[![Build Status](https://travis-ci.org/reverse-shell/routersploit.svg?branch=master)](https://travis-ci.org/reverse-shell/routersploit)
+[![Python 3.6](https://img.shields.io/badge/Python-3.6-yellow.svg)](http://www.python.org/download/)
 
 The RouterSploit Framework is an open-source exploitation framework dedicated to embedded devices.
 
 [![asciicast](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e.png)](https://asciinema.org/a/8u75xcjuacnbpwz9feaixde9e?autoplay=1)
 
-# Installation
-
-	sudo apt-get install python-requests python-paramiko python-netsnmp
-	git clone https://github.com/reverse-shell/routersploit
-	cd routersploit
-	./rsf.py
-
-# Update
-
-Update RouterSploit Framework often. Project is under heavy development and new modules are shipped almost everyday.
-
-    cd routersploit
-    git pull
-
-# Usage
-The RouterSploit Framework consists of various modules that aids penetration testing operations:
+It consists of various modules that aids penetration testing operations:
 
 * exploits - modules that take advantage of identified vulnerabilities
 * creds - modules designed to test credentials against network services
-* scanners - modules that check if target is vulnerable to any exploit
+* scanners - modules that check if a target is vulnerable to any exploit
+* payloads - modules that are responsible for generating payloads for various architectures and injection points
+* generic - modules that perform generic attacks 
 
-Check dedicated page [Usage](https://github.com/reverse-shell/routersploit/wiki/Usage)
+# Installation
 
-# Contribution
+## Requirements
 
-There are many ways to contribute to The RouterSploit Framework project, and the RouterSploit team is grateful for all contributions. This overview summarizes the most important steps to get you started as a contributor.
+Required:
+* future
+* requests
+* paramiko
+* pysnmp
+* pycrypto
 
-* Report bugs to the routersploit issue tracker.
-* Make suggestions for changes, updates, or new features to the routersploit issue tracker.
-* Contribute bug fixes, example code, documentation, or tutorials to routersploit.
-* Contribute new features to routersploit.
+Optional:
+* bluepy - bluetooth low energy 
 
-Check our [Contribution Guidelines](https://github.com/reverse-shell/routersploit/wiki/Contribution-Guidelines)
+## Installation on Kali Linux
+
+```
+apt-get install python3-pip
+git clone https://www.github.com/threat9/routersploit
+cd routersploit
+python3 -m pip install -r requirements.txt
+python3 rsf.py
+```
+
+Bluetooth Low Energy support:
+```
+apt-get install libglib2.0-dev
+python3 -m pip install bluepy
+python3 rsf.py
+```
+
+## Installation on Ubuntu 18.04 & 17.10
+
+```
+sudo add-apt-repository universe
+sudo apt-get install git python3-pip
+git clone https://www.github.com/threat9/routersploit
+python3 -m pip install -r requirements
+python3 rsf.py
+```
+
+Bluetooth Low Energy support:
+```
+apt-get install libglib2.0-dev
+python3 -m pip install bluepy
+python3 rsf.py
+```
+
+
+## Installation on OSX
+
+```
+git clone https://www.github.com/threat9/routersploit
+cd routersploit
+sudo python3 -m pip install -r requirements.txt
+python3 rsf.py
+```
+
+## Running on Docker
+
+```
+git clone https://www.github.com/threat9/routersploit
+cd routersploit
+docker build -t routersploit .
+docker run -it --rm routersploit
+```
+
+# Update
+
+Update RouterSploit Framework often. The project is under heavy development and new modules are shipped almost every day.
+
+```
+cd routersploit
+git pull
+```
 
 # License
 
-License has been taken from BSD licensing and applied to RouterSploit Framework.
-Please see LICENSE for more details.
+The RouterSploit Framework is under a BSD license.
+Please see [LICENSE](LICENSE) for more details.
