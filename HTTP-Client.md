@@ -190,6 +190,8 @@ if response:
 **Example**
 
 ```python
+login_url = self.get_target_url(path="/cgi-bin/chklogin.cgi")
+print_info("Please login at: {}".format(login_url))
 ```
 
 ### HTTPClient.http_test_connect
@@ -207,4 +209,6 @@ if response:
 **Example**
 
 ```python
+if self.http_test_connect():
+    print_status("Remote HTTP server is listening")
 ```
