@@ -66,7 +66,7 @@ Send data to TCP server
 |---|---|
 | bool | True if sending data was successful, False otherwise |
 
-***Example***
+**Example**
 
 ```python
 ```
