@@ -27,8 +27,3 @@ References:
 -  https://www.exploit-db.com/exploits/24975/
 ```
 4. Try to use proof of concept exploit and check if it works properly. If it does, feel free to create new issue bug with explanation that the routersploit's module does not work properly.
-
-## Development
-* [Creating exploit module](https://github.com/reverse-shell/routersploit/wiki/Creating-Exploit)
-* [Creating creds module](https://github.com/reverse-shell/routersploit/wiki/Creating-Creds)
-* [Creating scanner module](https://github.com/reverse-shell/routersploit/wiki/Creating-Scanner)
