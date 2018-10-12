@@ -35,11 +35,13 @@
 
 | Param | Type | Description | Required |
 |---|---|---|---|
+| path | str | path to HTTP server resource | no, default="" |
 
 **Returns**
 
 | Type | Description |
 |---|---|
+| str | full target url with correct schema: http/https |
 
 **Example**
 
@@ -50,11 +52,13 @@
 
 **Params**
 
-| Param | Type | Description | Required |
-|---|---|---|---|
+* None
 
 **Returns**
 
+| Type | Description |
+|---|---|
+| bool | True if test connection was successful, False otherwise |
 **Example**
 
 ```python
