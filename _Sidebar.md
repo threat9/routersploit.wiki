@@ -1,5 +1,4 @@
 # Usage
-* [Overview](https://github.com/threat9/routersploit/wiki)
 * [Installation](https://github.com/threat9/routersploit/wiki/Installation)
 * [License](https://github.com/threat9/routersploit/wiki/License)
 
