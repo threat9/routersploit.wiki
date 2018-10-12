@@ -1,5 +1,5 @@
 # Contribution
-* [General Guideline](https://github.com/threat9/routersploit/wiki)
+* [General Guidelines](https://github.com/threat9/routersploit/wiki/Contribution-Guidelines)
 
 ## Communication
 * [HTTP Client](https://github.com/threat9/routersploit/wiki/HTTP-Client)
