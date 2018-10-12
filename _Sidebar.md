@@ -1,7 +1,7 @@
 # Contribution
 * [General Guidelines](https://github.com/threat9/routersploit/wiki/Contribution-Guidelines)
 
-## Communication
+### Communication
 * [HTTP Client](https://github.com/threat9/routersploit/wiki/HTTP-Client)
 * [TCP Client](https://github.com/threat9/routersploit/wiki/TCP-Client)
 * [UDP Client](https://github.com/threat9/routersploit/wiki/UDP-Client)
