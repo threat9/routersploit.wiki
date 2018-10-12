@@ -35,17 +35,17 @@ Create TCPCli object
 
 Connect to TCP server
 
-***Params***
+**Params**
 
 * None
 
-***Returns***
+**Returns**
 
 | Type | Description |
 |---|---|
 | bool | True if connection was successful, False otherwise |
 
-***Example***
+**Example**
 
 ```python
 ```
@@ -54,13 +54,13 @@ Connect to TCP server
 
 Send data to TCP server
 
-***Params***
+**Params**
 
 | Param | Type | Description | Required |
 |---|---|---|---|
 | data | bytes | data that should be sent to TCP server | yes |
 
-***Returns***
+**Returns**
 
 | Type | Description |
 |---|---|
@@ -75,19 +75,19 @@ Send data to TCP server
 
 Receive data from TCP server 
 
-***Params***
+**Params**
 
 | Param | Type | Description | Required |
 |---|---|---|---|
 | num | int | number of bytes that should be received from the server | yes |
 
-***Returns***
+**Returns**
 
 | Type | Description |
 |---|---|
 | bytes | data that was received from the server |
 
-***Example***
+**Example**
 
 ```python
 ```
@@ -96,19 +96,19 @@ Receive data from TCP server
 
 Receive all data sent by the server
 
-***Params***
+**Params**
 
 | Param | Type | Description | Required |
 |---|---|---|---|
 | num | int | number of total bytes that should be received from the server |
 
-***Returns***
+**Returns**
 
 | Type | Description |
 |---|---|
 | bytes | data that was received from the server |
 
-***Example***
+**Example**
 
 ```python
 ```
@@ -121,13 +121,13 @@ Close connection to TCP server
 
 * None
 
-***Returns***
+**Returns**
 
 | Type | Description |
 |---|---|
 | bool | True if closing connection was successful, False otherwise |
 
-***Example***
+**Example**
 
 ```python
 ```
