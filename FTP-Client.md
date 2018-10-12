@@ -1,6 +1,6 @@
-# FTP Communication
+# FTP Client
 
-## Example exploit that utilises FTP communication
+## Example exploit that utilises FTP communication as a client
 
 ```python
 from routersploit.core.exploit import *
