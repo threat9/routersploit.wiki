@@ -16,7 +16,7 @@
 | method | str | method that should be issued e.g. GET, POST | yes |
 | path | str | path to the resource that should be requested | yes |
 | session | requests | session manager that should be used | no, default=requests |
-| kwargs | any | kwargs arguments passed to request method |
+| kwargs | any | kwargs arguments passed to request method | no |
 
 **Returns**
 
@@ -59,6 +59,7 @@
 | Type | Description |
 |---|---|
 | bool | True if test connection was successful, False otherwise |
+
 **Example**
 
 ```python
