@@ -2,7 +2,7 @@
 
 ## Example Payload Generation
 
-```bash
+```
 rsf > use payloads/mipsle/reverse_tcp
 rsf (MIPSLE Reverse TCP) > show options
 
