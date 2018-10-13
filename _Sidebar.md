@@ -8,10 +8,10 @@
 
 ## Module Development
 
-* [Creating Exploit](https://github.com/threat9/routersploit/wiki/Creating-Exploit)
-* [Creating Payload](https://github.com/threat9/routersploit/wiki/Creating-Payload)
-* [Creating Encoder](https://github.com/threat9/routersploit/wiki/Creating-Encoder)
-* [Creating Creds Module](https://github.com/threat9/routersploit/wiki/Creating-Creds)
+* [Exploits](https://github.com/threat9/routersploit/wiki/Exploits)
+* [Payloads](https://github.com/threat9/routersploit/wiki/Payloads)
+* [Encoders](https://github.com/threat9/routersploit/wiki/Encoders)
+* [Creds](https://github.com/threat9/routersploit/wiki/Creds)
 
 **Communication**
 
