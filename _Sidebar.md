@@ -1,7 +1,13 @@
-# Usage
+# General
 * [Home](https://github.com/threat9/routersploit/wiki)
 * [Installation](https://github.com/threat9/routersploit/wiki/Installation)
 * [License](https://github.com/threat9/routersploit/wiki/License)
+
+# Usage
+* [Scanning](https://github.com/threat9/routersploit/wiki/Scanning)
+* [Exploiting Target](https://github.com/threat9/routersploit/wiki/Exploiting-Target)
+* [Testing Credentials](https://github.com/threat9/routersploit/wiki/Testing-Credentials)
+* [Generating Payloads](https://github.com/threat9/routersploit/wiki/Generating-Payloads)
 
 # Contribution
 * [General Guidelines](https://github.com/threat9/routersploit/wiki/Contribution-Guidelines)
