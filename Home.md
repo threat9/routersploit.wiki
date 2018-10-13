@@ -12,4 +12,5 @@ It consists of various modules that aids penetration testing operations:
 * creds - modules designed to test credentials against network services
 * scanners - modules that check if a target is vulnerable to any exploit
 * payloads - modules that are responsible for generating payloads for various architectures and injection points
+* encoders - modules used for encoding payloads to bypass signatures and forbidden bytes
 * generic - modules that perform generic attacks 
