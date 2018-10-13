@@ -8,7 +8,7 @@
 
 ## Module Development
 
-* [Creating-Exploit-Module](https://github.com/threat9/routersploit/wiki/Creating-Exploit-Module)
+* [Creating Exploit Module](https://github.com/threat9/routersploit/wiki/Creating-Exploit-Module)
 
 **Communication**
 
