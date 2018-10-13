@@ -51,7 +51,7 @@ payload = (
 
 ## Payload Generation
 
-Payloads can be generated into following formats:
+Payloads can be generated into following formats `output`:
 * `elf` - elf binary that can be executed on the target system (CPU architecture has to match)
 * `c` - payload that can be used as a part of C exploit and injected directly into memory
 * `python` - payload that can be used as a part of python exploit and injected directly into memory
