@@ -8,6 +8,8 @@
 
 ## Module Development
 
+* [Creating-Exploit-Module](https://github.com/threat9/routersploit/wiki/Creating-Exploit-Module)
+
 **Communication**
 
 * [HTTP Client](https://github.com/threat9/routersploit/wiki/HTTP-Client)
