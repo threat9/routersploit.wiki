@@ -126,5 +126,5 @@ snmp_client = self.snmp_create()
 
 ```python
 snmp_client = self.snmp_create()
-snmp = snmp_client.get("private", self.oids[name])
+snmp = snmp_client.get("private", "1.3.6.1.4.1.4491.2.4.1.1.6.1.1.0")
 ```
