@@ -93,6 +93,7 @@ class Exploit(UDPClient):
 **Example**
 
 ```python
+udp_client = self.udp_create()
 ```
 
 ## UDPCli Methods
@@ -114,6 +115,10 @@ class Exploit(UDPClient):
 **Example**
 
 ```python
+udp_client = self.udp_create()
+if udp_client:
+    udp_client.send(payload)
+    udp_client.close()
 ```
 
 ### UDPCli.recv
@@ -133,6 +138,10 @@ class Exploit(UDPClient):
 **Example**
 
 ```python
+udp_client = self.udp_create()
+if udp_client:
+    response = udp_client.recv(1024)
+    udp_client.close()
 ```
 
 ### UDPCli.close
@@ -150,4 +159,7 @@ class Exploit(UDPClient):
 **Example**
 
 ```python
+udp_client = self.udp_create()
+if udp_client:
+    udp_client.close()
 ```
