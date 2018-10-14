@@ -1,5 +1,7 @@
 # Testing Credentials
 
+## Example of testing SSH default credentials
+
 ```
 rsf > use creds/generic/ssh_default
 rsf (SSH Default Creds) > show options
